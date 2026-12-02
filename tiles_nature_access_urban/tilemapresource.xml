@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <TileMap version="1.0.0" tilemapservice="http://tms.osgeo.org/1.0.0">
+      <Title>nature_access_urban_rgb.tif</Title>
+      <Abstract></Abstract>
+      <SRS>PROJCRS["WGS 84 / Equal Earth Greenwich",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Equal Earth Greenwich",METHOD["Equal Earth",ID["EPSG",1078]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["(E)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["(N)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Very small scale equal-area mapping - Europe-Africa-centred."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",8857]]</SRS>
+      <BoundingBox minx="-17243953.79778860136867" miny="-8393438.36138265207410" maxx="17245135.29749557748437" maxy="8392927.59846645593643"/>
+      <Origin x="-17243953.79778860136867" y="-8393438.36138265207410"/>
+      <TileFormat width="256" height="256" mime-type="image/png" extension="png"/>
+      <TileSets profile="raster">
+        <TileSet href="0" units-per-pixel="259499.37715708764154" order="0"/>
+        <TileSet href="1" units-per-pixel="129749.68857854382077" order="1"/>
+        <TileSet href="2" units-per-pixel="64874.84428927191038" order="2"/>
+        <TileSet href="3" units-per-pixel="32437.42214463595519" order="3"/>
+        <TileSet href="4" units-per-pixel="16218.71107231797760" order="4"/>
+        <TileSet href="5" units-per-pixel="8109.35553615898880" order="5"/>
+        <TileSet href="6" units-per-pixel="4054.67776807949440" order="6"/>
+        <TileSet href="7" units-per-pixel="2027.33888403974720" order="7"/>
+        <TileSet href="8" units-per-pixel="1013.66944201987360" order="8"/>
+      </TileSets>
+    </TileMap>
+    
